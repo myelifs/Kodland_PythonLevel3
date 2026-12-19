@@ -1,0 +1,7 @@
+.env
+tasks.db
+__pycache__/
+.pytest_cache/
+venv/
+.venv/
+images/*.png
