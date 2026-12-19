@@ -11,36 +11,30 @@
 
 ## Kurulum
 
-```bash
+
 git clone <repo-url>
 cd task_manager_bot
 python -m venv venv
 # Windows: venv\Scripts\activate   |   Linux/macOS: source venv/bin/activate
 pip install -r requirements.txt
-```
+
 
 `.env.example` dosyasını `.env` olarak kopyalayın ve doldurun:
 
-```
 DISCORD_TOKEN=discord_bot_tokeniniz
 REVE_API_KEY=reve_api_anahtariniz
-```
 
 > Discord Developer Portal → Bot sekmesinde **Message Content Intent** seçeneğini açmayı unutmayın.
 
 ## Başlatma
 
-```bash
 python bot.py
-```
+
 
 ## Testler
 
 Testler her test için geçici (izole) bir SQLite veritabanı kullanır.
 
-```bash
 python run_tests.py
 # veya
 pytest -v
-```
-
